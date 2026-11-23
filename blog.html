@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akika | Repostería Saludable Sin Culpa</title>
+    <meta name="theme-color" content="#4C4541">
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <!-- <link rel="stylesheet" href="style.css"> -->
+     <link rel="stylesheet" href="style.css?v=2">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- ========================================== -->
+    <!-- SEO BÁSICO Y ROBOTS                        -->
+    <!-- ========================================== -->
+    <meta name="description"
+        content="Akika: Repostería saludable en Palermo, Huila. Postres 100% artesanales, sin azúcar refinada y sin harina de trigo. Apto para diabéticos y dieta Keto.">
+    <meta name="keywords"
+        content="repostería saludable, postres keto, sin azúcar, harina de almendras, Palermo Huila, postres para diabéticos, brownies saludables, alulosa, galletas keto">
+    <meta name="author" content="Akika Repostería">
+
+    <!-- Instrucciones para el Robot de Google -->
+    <meta name="robots" content="index, follow">
+    <!-- Evita contenido duplicado indicando la URL principal -->
+    <link rel="canonical" href="https://akikareposteria.com/">
+
+    <!-- ========================================== -->
+    <!-- OPEN GRAPH (Para compartir en WhatsApp/Facebook) -->
+    <!-- ========================================== -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://akikareposteria.com/">
+    <meta property="og:title" content="Akika | Repostería Saludable Sin Culpa">
+    <meta property="og:description"
+        content="El placer de un buen postre sin remordimientos. Horneamos con harina de almendra, alulosa y cacao amargo. ¡Pide el tuyo en Palermo, Huila!">
+    <!-- Asegúrate de que esta imagen exista en tu carpeta assets. Se verá al compartir el link -->
+    <meta property="og:image" content="https://akikareposteria.com/assets/banner.jpg">
+    <meta property="og:site_name" content="Akika Repostería">
+
+    <!-- ========================================== -->
+    <!-- TWITTER CARDS                              -->
+    <!-- ========================================== -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://akikareposteria.com/">
+    <meta name="twitter:title" content="Akika | Repostería Saludable Sin Culpa">
+    <meta name="twitter:description"
+        content="Postres saludables, keto y sin azúcar refinada en Palermo, Huila. Dulzura que cuida de ti.">
+    <meta name="twitter:image" content="https://akikareposteria.com/assets/banner.jpg">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- ========================================== -->
+    <!-- SCHEMA MARKUP (Negocio Local / Repostería) -->
+    <!-- ========================================== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Bakery",
+      "name": "Akika Repostería",
+      "image": [
+        "https://akikareposteria.com/assets/banner.jpg",
+        "https://akikareposteria.com/logo.png"
+      ],
+      "@id": "https://akikareposteria.com/",
+      "url": "https://akikareposteria.com/",
+      "telephone": "+573247621157",
+      "priceRange": "$$",
+      "menu": "https://akikareposteria.com/#catalogo",
+      "servesCuisine": ["Repostería Saludable", "Keto", "Sin Gluten", "Sin Azúcar"],
+      "description": "El placer de un buen postre sin remordimientos. Horneamos brownies y galletas con harina de almendra, alulosa y cacao amargo en Palermo, Huila.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Palermo",
+        "addressLocality": "Palermo",
+        "addressRegion": "Huila",
+        "addressCountry": "CO"
+      },
+      "sameAs": [
+        "https://www.facebook.com/share/1GoVgukQph", 
+        "https://www.instagram.com/akikasaludable?vrfl=Yno1bHkzcm5xMmE="
+      ]
+    }
+    </script>
+
+    <!-- Google Tag Manager -->
+
+    <script async src="https://www.googletagmanager.com/gtm.js?id=G-P6D5JJ63Z8"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+    </script>
+
+</head>
+
+<body class="antialiased selection:bg-miel selection:text-cacao overflow-x-hidden">
+
+    <!-- Top Mode Switcher Banner (Fijo) -->
+    <div class="bg-cacao text-crema py-2 px-3 sm:px-4 fixed w-full top-0 z-50 shadow-md border-b border-cacaoLight">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs sm:text-sm">
+            <div class="flex items-center justify-start sm:justify-start gap-2 w-full sm:w-auto">
+                <button onclick="window.scrollTo({top:0, behavior:'smooth'}); return false;"
+                    class="flex items-center gap-2.5 sm:gap-3 group">
+                    <span
+                        class="bg-miel text-cacao font-bold px-2.5 py-0.5 rounded-full text-[11px] uppercase tracking-wider shrink-0">Akika</span>
+                </button>
+                <span class="text-crema/85 text-xs truncate">Repostería Saludable</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- VIEW 2: AKIKA LANDING PAGE & STORE         -->
+    <!-- ========================================== -->
+
+    <!-- Espaciado superior (pt-101px/121px) para que el Hero no se esconda detrás del menú fijo -->
+    <div id="view-landing" class="pt-[101px] sm:pt-[121px]">
+
+        <!-- Navbar (Fijo) -->
+        <header
+            class="fixed w-full top-[37px] sm:top-[41px] z-40 bg-crema/95 backdrop-blur-md border-b border-cacao/10 transition-all">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+                <!-- Brand Logo -->
+                <div class="flex items-center gap-1">
+                    <a href="#">
+                        <img src="logo.png" style="display: block; margin: 0 auto;" alt="Akika Logo"
+                            class="w-7 h-7 sm:w-12 sm:h-12">
+                    </a>
+                    <a href="javascript:void(0)" onclick="window.scrollTo({top:0, behavior:'smooth'}); return false;"
+                        class="flex items-center gap-2.5 sm:gap-3 group">
+                        <div class="flex flex-col">
+                            <span
+                                class="font-brand text-2xl sm:text-3xl font-bold text-cacao leading-none tracking-tight">akika</span>
+                            <span
+                                class="text-[8px] sm:text-[9px] uppercase tracking-[0.2em] text-salviaDark font-bold mt-0.5">Dulcemente
+                                sin culpa</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-cacao">
+                    <a href="javascript:void(0)"
+                        onclick="document.getElementById('nosotros').scrollIntoView({behavior:'smooth'}); return false;"
+                        class="hover:text-salviaDark transition-colors">Nosotros</a>
+                    <a href="javascript:void(0)"
+                        onclick="document.getElementById('ingredientes').scrollIntoView({behavior:'smooth'}); return false;"
+                        class="hover:text-salviaDark transition-colors">Ingredientes</a>
+                    <a href="javascript:void(0)"
+                        onclick="document.getElementById('catalogo').scrollIntoView({behavior:'smooth'}); return false;"
+                        class="hover:text-salviaDark transition-colors">Menú</a>
+                    <a href="javascript:void(0)"
+                        onclick="document.getElementById('filosofia').scrollIntoView({behavior:'smooth'}); return false;"
+                        class="hover:text-salviaDark transition-colors">Sin Culpa</a>
+                    <a href="javascript:void(0)" onclick="scrollToOrder(); return false;"
+                        class="hover:text-salviaDark transition-colors">Hacer Pedido</a>
+                </nav>
+
+                <!-- Cart & Mobile Menu Toggle -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <button onclick="scrollToOrder()"
+                        class="relative bg-miel hover:bg-mielDark text-cacao font-bold px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm transition-all shadow-sm flex items-center gap-1.5 sm:gap-2">
+                        <i data-lucide="shopping-bag" class="w-4 h-4 shrink-0"></i>
+                        <span>Mi Pedido</span>
+                        <span id="cart-badge"
+                            class="bg-cacao text-crema text-[11px] w-5 h-5 rounded-full flex items-center justify-center font-bold">0</span>
+                    </button>
+                    <button onclick="toggleMobileMenu()"
+                        class="md:hidden p-2 rounded-xl bg-cremaDark/70 text-cacao hover:bg-cremaDark transition-colors"
+                        aria-label="Abrir menú">
+                        <i data-lucide="menu" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation Drawer -->
+            <div id="mobile-menu"
+                class="max-h-0 overflow-hidden md:hidden bg-crema border-t border-cacao/10 transition-all duration-[400ms] ease-in-out">
+                <div class="px-4 pt-3 pb-4 space-y-2 shadow-lg">
+                    <a href="javascript:void(0)"
+                        onclick="document.getElementById('nosotros').scrollIntoView({behavior:'smooth'}); toggleMobileMenu(); return false;"
+                        class="block px-3 py-2 rounded-xl text-sm font-semibold text-cacao hover:bg-cremaDark/60">💛
+                        Nosotros</a>
+                    <a href="javascript:void(0)"
+                        onclick="document.getElementById('ingredientes').scrollIntoView({behavior:'smooth'}); toggleMobileMenu(); return false;"
+                        class="block px-3 py-2 rounded-xl text-sm font-semibold text-cacao hover:bg-cremaDark/60">🌰
+                        Ingredientes Nobles</a>
+                    <a href="javascript:void(0)"
+                        onclick="document.getElementById('catalogo').scrollIntoView({behavior:'smooth'}); toggleMobileMenu(); return false;"
+                        class="block px-3 py-2 rounded-xl text-sm font-semibold text-cacao hover:bg-cremaDark/60">🧁
+                        Menú Sin Culpa</a>
+                    <a href="javascript:void(0)"
+                        onclick="document.getElementById('pedidos').scrollIntoView({behavior:'smooth'}); toggleMobileMenu(); return false;"
+                        class="block px-3 py-2 rounded-xl text-sm font-semibold text-cacao bg-miel/40">🛵 Hacer
+                        Pedido</a>
+                </div>
+            </div>
+        </header>
+        <main class="overflow-x-hidden">
+            <!-- Hero Section -->
+            <section class="bg-crema relative pt-8 pb-16 md:py-24 overflow-hidden">
+                <!-- Decorative background blobs -->
+                <div class="absolute -top-24 -right-24 w-96 h-96 bg-miel/20 rounded-full blur-3xl pointer-events-none">
+                </div>
+                <div class="absolute top-1/2 -left-24 w-80 h-80 bg-salvia/20 rounded-full blur-3xl pointer-events-none">
+                </div>
+
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                        <!-- Left Column: Copy -->
+                        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                            <div
+                                class="inline-flex items-center gap-2 bg-salvia/25 border border-salvia text-cacao px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold">
+                                <span class="w-2 h-2 rounded-full bg-salviaDark animate-ping"></span>
+                                0% Azúcar Refinada • 0% Harina de Trigo
+                            </div>
+
+                            <h1 class="text-4xl sm:text-6xl font-bold text-cacao leading-[1.12] tracking-tight">
+                                El placer de un buen postre, <span
+                                    class="italic font-normal text-salviaDark underline decoration-miel decoration-wavy decoration-2 underline-offset-8">sin
+                                    culpa</span> ni remordimientos.
+                            </h1>
+
+                            <p class="text-base sm:text-lg text-cacaoLight max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                                En <strong>Akika</strong> reinventamos tus antojos favoritos. Horneamos
+                                <strong>cupcakes, brownies y galletas</strong> artesanales usando exclusivamente harina
+                                de almendra, alulosa y chocolate amargo real.
+                            </p>
+
+                            <div
+                                class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                                <a href="javascript:void(0)"
+                                    onclick="document.getElementById('catalogo').scrollIntoView({behavior:'smooth'}); return false;"
+                                    class="w-full sm:w-auto bg-cacao hover:bg-cacaoLight text-crema font-bold px-8 py-4 rounded-full transition-all shadow-lg hover:shadow-xl flex items-center justify-center gap-2 text-base">
+                                    Ver Menú Saludable
+                                    <i data-lucide="arrow-right" class="w-5 h-5 text-miel"></i>
+                                </a>
+                                <a href="javascript:void(0)"
+                                    onclick="document.getElementById('ingredientes').scrollIntoView({behavior:'smooth'}); return false;"
+                                    class="w-full sm:w-auto bg-cremaDark/70 hover:bg-cremaDark text-cacao border border-cacao/15 font-semibold px-7 py-4 rounded-full transition-all flex items-center justify-center gap-2 text-base">
+                                    <i data-lucide="sparkles" class="w-4 h-4 text-salviaDark"></i>
+                                    Conoce nuestros ingredientes
+                                </a>
+                            </div>
+
+                            <!-- Trust Badges -->
+                            <div class="pt-6 grid grid-cols-3 gap-4 border-t border-cacao/10 max-w-lg mx-auto lg:mx-0">
+                                <div class="flex items-center gap-2 justify-center lg:justify-start">
+                                    <div
+                                        class="w-8 h-8 rounded-full bg-miel/30 flex items-center justify-center text-cacao shrink-0">
+                                        <i data-lucide="shield-check" class="w-4 h-4"></i>
+                                    </div>
+                                    <span class="text-xs font-semibold text-cacao leading-tight">Apto Keto &
+                                        Diabéticos</span>
+                                </div>
+                                <div class="flex items-center gap-2 justify-center lg:justify-start">
+                                    <div
+                                        class="w-8 h-8 rounded-full bg-salvia/30 flex items-center justify-center text-cacao shrink-0">
+                                        <i data-lucide="wheat-off" class="w-4 h-4"></i>
+                                    </div>
+                                    <span class="text-xs font-semibold text-cacao leading-tight">100% Libre de
+                                        Gluten</span>
+                                </div>
+                                <div class="flex items-center gap-2 justify-center lg:justify-start">
+                                    <div
+                                        class="w-8 h-8 rounded-full bg-miel/30 flex items-center justify-center text-cacao shrink-0">
+                                        <i data-lucide="heart-handshake" class="w-4 h-4"></i>
+                                    </div>
+                                    <span class="text-xs font-semibold text-cacao leading-tight">Hecho en Casa con
+                                        Amor</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Column: Visual Composition -->
+                        <div class="lg:col-span-5 relative flex justify-center">
+                            <div
+                                class="bg-[url('./assets/banner.jpg')] bg-cover bg-center relative w-full max-w-md aspect-square flex items-center justify-center reounded rounded-xl">
+                                <!-- Animated background shape -->
+                                <!-- <div class="absolute -left-[350px] -z-10 inset-20 bg-gradient-to-tr from-salvia/40 via-miel/40 to-cremaDark blob-shape"></div> -->
+
+                                <!-- Main Dessert Art Card -->
+                                <div
+                                    class="absolute bg-black/40 backdrop-blur-md p-6 sm:p-8 rounded-b-xl shadow-xl w-full text-center bottom-0 left-1/2 -translate-x-1/2">
+                                    <!-- Custom Aesthetic SVG of Cupcake, Brownie & Cookie -->
+                                    <!-- <img src="./assets/banner.jpg" alt="Cupcake, Brownie y Galleta" class="mx-auto w-100 rounded-lg sm:w-40 shadow-lg shadow-black/20">
+                                <div class="mt-2"> -->
+                                    <span
+                                        class="bg-salvia/30 text-miel text-xs font-bold px-3 py-1 rounded-full shadow-sm">100%
+                                        Artesanal Keto & Paleo Friendly</span>
+                                    <h3 class="font-brand text-xl font-bold text-miel mt-2">Dulzura que cuida de ti</h3>
+                                    <p class="text-xs text-white mt-1">Sin picos de insulina • Textura suave y húmeda
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Floating badge -->
+                            <div
+                                class="absolute -bottom-14 -left-2 sm:left-4 bg-black/90 p-4 rounded-2xl shadow-lg flex items-center gap-3 z-20 border border-miel/30 opacity-80">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-miel text-cacao flex items-center justify-center font-bold text-lg">
+                                    0%
+                                </div>
+                                <div class="text-left">
+                                    <p class="text-xs font-bold text-miel uppercase tracking-wider">Azúcar y Trigo</p>
+                                    <p class="text-xs text-crema/90">Endulzado con Alulosa</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    </div>
+ 
+
+    <!-- Ingredientes Estrella Section -->
+    <section id="ingredientes" class="py-16 bg-cacao text-crema relative scroll-mt-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-miel font-bold tracking-widest uppercase text-xs">Nuestra Magia Natural</span>
+                <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-crema">¿Por qué puedes comer Akika sin remordimientos?</h2>
+                <p class="text-crema/80 mt-3 text-sm sm:text-base">
+                    Reemplazamos los ingredientes inflamatorios de la pastelería tradicional por tres super-ingredientes
+                    nobles que nutren tu cuerpo sin sacrificar el sabor.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Ingrediente 1 -->
+                <div
+                    class="bg-cacaoLight/30 border border-crema/10 rounded-3xl p-8 hover:border-miel/50 transition-all">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-crema text-cacao flex items-center justify-center mb-6 shadow-md">
+                        <i data-lucide="nut" class="w-7 h-7 text-cacao"></i>
+                    </div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-miel">Cero Harinas Refinadas</span>
+                    <h3 class="text-2xl font-bold text-crema mt-1 mb-3">Harina de Almendra</h3>
+                    <p class="text-crema/80 text-sm leading-relaxed">
+                        Rica en grasas saludables, proteína vegetal, vitamina E y fibra. Aporta una miga húmeda, suave y
+                        deliciosa sin gluten y con muy pocos carbohidratos.
+                    </p>
+                </div>
+
+                <!-- Ingrediente 2 -->
+                <div
+                    class="bg-cacaoLight/30 border border-crema/10 rounded-3xl p-8 hover:border-miel/50 transition-all">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-salvia text-cacao flex items-center justify-center mb-6 shadow-md">
+                        <i data-lucide="flower-2" class="w-7 h-7 text-cacao"></i>
+                    </div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-salvia">Cero Azúcar Añadida</span>
+                    <h3 class="text-2xl font-bold mt-1 mb-3 text-crema">Endulzado con Alulosa</h3>
+                    <p class="text-crema/80 text-sm leading-relaxed">
+                        Un endulzante natural de origen vegetal que sabe idéntico al azúcar, carameliza igual al
+                        hornear, pero <strong>no eleva la glucosa ni aporta calorías vacías</strong> (sin regusto
+                        amargo).
+                    </p>
+                </div>
+
+                <!-- Ingrediente 3 -->
+                <div
+                    class="bg-cacaoLight/30 border border-crema/10 rounded-3xl p-8 hover:border-miel/50 transition-all">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-miel text-cacao flex items-center justify-center mb-6 shadow-md">
+                        <i data-lucide="sparkles" class="w-7 h-7 text-cacao"></i>
+                    </div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-miel">Antioxidantes Puros</span>
+                    <h3 class="text-2xl font-bold mt-1 mb-3 text-crema">Chocolate Amargo Real</h3>
+                    <p class="text-crema/80 text-sm leading-relaxed">
+                        Usamos chocolate al 70% - 85% de cacao sin azúcar. Lleno de antioxidantes naturales que mejoran
+                        tu estado de ánimo y dan ese sabor intenso e irresistible.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner Comparativo Filosofía -->
+    <section id="filosofia" class="bg-crema py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-24">
+        <div
+            class="bg-gradient-to-r from-salvia/30 via-miel/25 to-salvia/30 rounded-3xl p-8 sm:p-12 border border-cacao/10 flex flex-col lg:flex-row items-center justify-between gap-8">
+            <div class="max-w-xl space-y-3 text-center lg:text-left">
+                <h3 class="text-2xl sm:text-3xl font-bold text-cacao">¿Antojo de media tarde o regalo especial?</h3>
+                <p class="text-cacaoLight text-sm sm:text-base">
+                    Nuestros postres están pensados para personas que cuidan su salud, deportistas, personas con
+                    diabetes o cualquiera que quiera disfrutar de algo dulce sin pesadez ni remordimientos.
+                </p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-4 shrink-0">
+                <div class="bg-crema px-5 py-4 rounded-2xl border border-cacao/10 text-center shadow-sm">
+                    <span class="block font-brand text-2xl font-bold text-cacao">100%</span>
+                    <span class="text-xs text-cacaoLight font-semibold">Artesanal</span>
+                </div>
+                <div class="bg-crema px-5 py-4 rounded-2xl border border-cacao/10 text-center shadow-sm">
+                    <span class="block font-brand text-2xl font-bold text-cacao">Bajo</span>
+                    <span class="text-xs text-cacaoLight font-semibold">Índice Glucémico</span>
+                </div>
+                <div class="bg-crema px-5 py-4 rounded-2xl border border-cacao/10 text-center shadow-sm">
+                    <span class="block font-brand text-2xl font-bold text-cacao">Keto</span>
+                    <span class="text-xs text-cacaoLight font-semibold">Friendly</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+    <!-- Footer -->
+    <footer class="bg-cacao text-crema pt-10 pb-2 border-t border-cacaoLight">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
+            <div class="flex flex-col sm:flex-row items-center gap-3">
+                <div class="flex items-center flex-col gap-1 mb-5">
+                    <div class="flex flex-col items-center">
+                        <img src="logo.png" alt="Logo Akika" class="w-8 h-8 sm:w-8 sm:h-8 mb-[-5px]">
+                        <span class="font-brand mb-5 text-3xl font-bold text-crema">akika</span>
+                    </div>
+                    <i data-lucide="heart" class="w-6 h-6 text-miel"></i>
+                </div>
+                <div>
+                    <p class="text-xs text-crema/70">Emprendimiento Familiar • Palermo, Huila • WhatsApp: 324 762 1157
+                    </p>
+                </div>
+            </div>
+            <div class="flex flex-wrap justify-center items-center gap-2 sm:gap-4 text-xs text-crema/70">
+                <a href="politica-tratamiento-datos.html"
+                    class="hover:text-miel transition-colors underline-offset-2 hover:underline">Política de Tratamiento
+                    de Datos</a>
+                <span>•</span>
+                <a href="terminos-condiciones.html"
+                    class="hover:text-miel transition-colors underline-offset-2 hover:underline">Términos y
+                    Condiciones</a>
+                <span>•</span>
+                <span>Hecho con amor, calidad y sentido humano</span>
+            </div>
+            <div class="text-[10px] text-miel text-center sm:text-right w-full sm:w-auto">
+                Todos los derechos reservados © 2026 Akika. Desarrollado por <strong>Huila DigitAll</strong>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

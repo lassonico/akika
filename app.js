@@ -27,6 +27,17 @@ const PRODUCTS = [
         image: './assets/vasitoCafe.webp'
     },
     {
+        id: 'kup-3',
+        name: 'Vasito cuchariable de Galleta con crema',
+        category: 'kupkakes',
+        tag: 'Nuevo',
+        price: 15000,
+        presentation: 'Vaso de 90/100g',
+        description: 'Vaso de 9 Oz con trocitos de galleta de 80/90g y crema de leche receta casera 100% artesanal endulzada con alulosa.',
+        macros: '2g Carbs Netos • 0g Azúcar',
+        image: './assets/vasitoGalleta.webp'
+    },
+    {
         id: 'bro-1',
         name: 'Fudgy Brownie Doble Cacao Amargo',
         category: 'brownies',
