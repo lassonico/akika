@@ -12,17 +12,12 @@
      <link rel="stylesheet" href="style.css?v=2">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <!-- ========================================== -->
     <!-- SEO BÁSICO Y ROBOTS                        -->
     <!-- ========================================== -->
-    <meta name="description"
-        content="Akika: Repostería saludable en Palermo, Huila. Postres 100% artesanales, sin azúcar refinada y sin harina de trigo. Apto para diabéticos y dieta Keto.">
-    <meta name="keywords"
-        content="repostería saludable, postres keto, sin azúcar, harina de almendras, Palermo Huila, postres para diabéticos, brownies saludables, alulosa, galletas keto">
+    <meta name="description" content="Akika: Repostería saludable en Palermo, Huila. Postres 100% artesanales, sin azúcar refinada y sin harina de trigo. Apto para diabéticos y dieta Keto.">
+    <meta name="keywords" content="repostería saludable, postres keto, sin azúcar, harina de almendras, Palermo Huila, postres para diabéticos, brownies, brownie sin gluten, brownies saludables, alulosa, galletas keto, galletas para diabeticos, galletas 0 azucar, cookie sin azucar">
     <meta name="author" content="Akika Repostería">
 
     <!-- Instrucciones para el Robot de Google -->
@@ -36,24 +31,20 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://akikareposteria.com/">
     <meta property="og:title" content="Akika | Repostería Saludable Sin Culpa">
-    <meta property="og:description"
-        content="El placer de un buen postre sin remordimientos. Horneamos con harina de almendra, alulosa y cacao amargo. ¡Pide el tuyo en Palermo, Huila!">
+    <meta property="og:description" content="El placer de un buen postre sin remordimientos. Horneamos con harina de almendra, alulosa y chocolate real. ¡Pide el tuyo en Palermo y Neiva, Huila!">
     <!-- Asegúrate de que esta imagen exista en tu carpeta assets. Se verá al compartir el link -->
     <meta property="og:image" content="https://akikareposteria.com/assets/banner.jpg">
     <meta property="og:site_name" content="Akika Repostería">
-
     <!-- ========================================== -->
     <!-- TWITTER CARDS                              -->
     <!-- ========================================== -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://akikareposteria.com/">
     <meta name="twitter:title" content="Akika | Repostería Saludable Sin Culpa">
-    <meta name="twitter:description"
-        content="Postres saludables, keto y sin azúcar refinada en Palermo, Huila. Dulzura que cuida de ti.">
+    <meta name="twitter:description" content="Postres saludables, keto y sin azúcar refinada en Palermo, Huila. Dulzura que cuida de ti.">
     <meta name="twitter:image" content="https://akikareposteria.com/assets/banner.jpg">
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
-
     <!-- ========================================== -->
     <!-- SCHEMA MARKUP (Negocio Local / Repostería) -->
     <!-- ========================================== -->
@@ -89,11 +80,20 @@
 
     <!-- Google Tag Manager -->
 
-    <script async src="https://www.googletagmanager.com/gtm.js?id=G-P6D5JJ63Z8"></script>
+    <!-- <script async src="https://www.googletagmanager.com/gtm.js?id=G-P6D5JJ63Z8"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
+    </script> -->
+
+    <!-- Google tag (gtag.js) - GA4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-P6D5JJ63Z8"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-P6D5JJ63Z8');
     </script>
 
 </head>
@@ -159,6 +159,7 @@
                         class="hover:text-salviaDark transition-colors">Sin Culpa</a>
                     <a href="javascript:void(0)" onclick="scrollToOrder(); return false;"
                         class="hover:text-salviaDark transition-colors">Hacer Pedido</a>
+                    <a href="/blog" class="text-cacao hover:text-salviaDark font-medium transition-colors">Blog</a>
                 </nav>
 
                 <!-- Cart & Mobile Menu Toggle -->
@@ -196,8 +197,8 @@
                         Menú Sin Culpa</a>
                     <a href="javascript:void(0)"
                         onclick="document.getElementById('pedidos').scrollIntoView({behavior:'smooth'}); toggleMobileMenu(); return false;"
-                        class="block px-3 py-2 rounded-xl text-sm font-semibold text-cacao bg-miel/40">🛵 Hacer
-                        Pedido</a>
+                        class="block px-3 py-2 rounded-xl text-sm font-semibold text-cacao bg-miel/40">🛵 Hacer Pedido</a>
+                    <a href="/blog.html" class="block px-3 py-2 rounded-xl text-sm font-semibold text-cacao">📖 Blog</a>    
                 </div>
             </div>
         </header>
@@ -707,6 +708,45 @@
                     </div>
                     <i data-lucide="heart" class="w-6 h-6 text-miel"></i>
                 </div>
+                <!-- Redes Sociales Akika -->
+                <div class="flex items-center justify-center gap-4 mt-6 mb-6">
+
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/akikasaludable/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Akika Repostería"
+                    class="w-10 h-10 rounded-full bg-white border border-cremaDark flex items-center justify-center text-cacao hover:bg-miel hover:border-miel transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+                    </svg>
+                </a>
+
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/profile.php?id=61595984024958" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Akika Repostería"
+                    class="w-10 h-10 rounded-full bg-white border border-cremaDark flex items-center justify-center text-cacao hover:bg-miel hover:border-miel transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                    </svg>
+                </a>
+
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/@akikapalermo" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Akika Repostería"
+                    class="w-10 h-10 rounded-full bg-white border border-cremaDark flex items-center justify-center text-cacao hover:bg-miel hover:border-miel transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                    <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+                    </svg>
+                </a>
+
+                <!-- YouTube -->
+                <a href="https://www.youtube.com/@Akikareposteríasaludable" target="_blank" rel="noopener noreferrer" aria-label="YouTube de Akika Repostería"
+                    class="w-10 h-10 rounded-full bg-white border border-cremaDark flex items-center justify-center text-cacao hover:bg-miel hover:border-miel transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                    <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/>
+                    <path d="m10 15 5-3-5-3z"/>
+                    </svg>
+                </a>
+
+                </div>
                 <div>
                     <p class="text-xs text-crema/70">Emprendimiento Familiar • Palermo, Huila • WhatsApp: 324 762 1157
                     </p>
@@ -783,8 +823,7 @@
             </button>
         </div>
     </div>
-
+    lucide.createIcons();
     <script src="app.js"></script>
 </body>
-
 </html>

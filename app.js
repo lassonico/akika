@@ -39,7 +39,7 @@ const PRODUCTS = [
     },
     {
         id: 'bro-1',
-        name: 'Fudgy Brownie Doble Cacao Amargo',
+        name: 'Fudgy Brownie de chocolate real',
         category: 'brownies',
         tag: 'Favorito Keto',
         price: 12000,
@@ -79,33 +79,34 @@ function renderProducts() {
     const filtered = currentFilter === 'todos'
         ? PRODUCTS
         : PRODUCTS.filter(p => p.category === currentFilter);
-
-    grid.innerHTML = filtered.map(product => `
-        <div class="bg-white/80 backdrop-blur-sm rounded-3xl p-6 border border-cacao/10 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group">
-            <div>
-                <div class="flex items-center justify-between mb-3">
-                    <span class="bg-salvia/30 text-cacao text-[11px] font-bold px-3 py-1 rounded-full">${product.tag}</span>
-                    <span class="text-xs font-semibold text-cacaoLight">${product.presentation}</span>
+    if(grid){
+        grid.innerHTML = filtered.map(product => `
+            <div class="bg-white/80 backdrop-blur-sm rounded-3xl p-6 border border-cacao/10 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="bg-salvia/30 text-cacao text-[11px] font-bold px-3 py-1 rounded-full">${product.tag}</span>
+                        <span class="text-xs font-semibold text-cacaoLight">${product.presentation}</span>
+                    </div>
+                    <div class="mb-4 overflow-hidden rounded-2xl border border-cacao/5 aspect-video bg-crema/70 relative">
+                        <img src="${product.image}" alt="${product.name}" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.src='https://placehold.co/600x338/4C4541/FCF0DA?text=Akika'">
+                    </div>
+                    <h3 class="font-brand text-xl font-bold text-cacao">${product.name}</h3>
+                    <p class="text-xs text-cacaoLight mt-2 leading-relaxed">${product.description}</p>
                 </div>
-                <div class="mb-4 overflow-hidden rounded-2xl border border-cacao/5 aspect-video bg-crema/70 relative">
-                    <img src="${product.image}" alt="${product.name}" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.src='https://placehold.co/600x338/4C4541/FCF0DA?text=Akika'">
+                <div class="mt-6 pt-4 border-t border-cacao/10">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-salviaDark flex items-center gap-1">
+                            <i data-lucide="leaf" class="w-3.5 h-3.5"></i> ${product.macros}
+                        </span>
+                        <span class="font-brand text-xl font-bold text-cacao">${formatCOP(product.price)}</span>
+                    </div>
+                    <button onclick="addToCart('${product.id}')" class="w-full bg-cacao hover:bg-cacaoLight text-crema font-semibold py-3 px-4 rounded-2xl text-sm transition-all flex items-center justify-center gap-2 shadow-sm">
+                        <i data-lucide="plus-circle" class="w-4 h-4 text-miel"></i> Agregar al Pedido
+                    </button>
                 </div>
-                <h3 class="font-brand text-xl font-bold text-cacao">${product.name}</h3>
-                <p class="text-xs text-cacaoLight mt-2 leading-relaxed">${product.description}</p>
             </div>
-            <div class="mt-6 pt-4 border-t border-cacao/10">
-                <div class="flex items-center justify-between mb-3">
-                    <span class="text-[11px] font-bold uppercase tracking-wider text-salviaDark flex items-center gap-1">
-                        <i data-lucide="leaf" class="w-3.5 h-3.5"></i> ${product.macros}
-                    </span>
-                    <span class="font-brand text-xl font-bold text-cacao">${formatCOP(product.price)}</span>
-                </div>
-                <button onclick="addToCart('${product.id}')" class="w-full bg-cacao hover:bg-cacaoLight text-crema font-semibold py-3 px-4 rounded-2xl text-sm transition-all flex items-center justify-center gap-2 shadow-sm">
-                    <i data-lucide="plus-circle" class="w-4 h-4 text-miel"></i> Agregar al Pedido
-                </button>
-            </div>
-        </div>
-    `).join('');
+        `).join('');
+    }
     lucide.createIcons();
 }
 
@@ -120,7 +121,7 @@ function filterProducts(cat) {
     }
     renderProducts();
 }
-
+ 
 function addToCart(productId) {
     const prod = PRODUCTS.find(p => p.id === productId);
     if (!prod) return;
@@ -414,7 +415,11 @@ window.onload = function () {
     // 1. Fecha por defecto (Mañana)
     const tomorrow = new Date();
     tomorrow.setDate(tomorrow.getDate() + 1);
-    document.getElementById('cust-date').valueAsDate = tomorrow;
+    const fechaInput = document.getElementById('cust-date'); // usa el ID que ya tienes en la línea 417
+    if (fechaInput) {
+        fechaInput.valueAsDate = new Date();
+        document.getElementById('cust-date').valueAsDate = tomorrow;
+    }
 
     // 2. Renderizados
     renderProducts();
