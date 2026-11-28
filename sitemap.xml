@@ -3,7 +3,7 @@
   
   <!-- Página Principal (Menú, Nosotros, Pedidos) -->
   <url>
-    <loc>https://akikareposteria.com/</loc>
+    <loc>https://akikareposteria.com</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,7 +12,19 @@
     <loc>https://akikareposteria.com/blog</loc>
     <priority>0.9</priority>
   </url>
-
+  <!-- Articulos del blog -->
+  <url>
+    <loc>https://akikareposteria.com/blog/trampa-postres-sin-azucar</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://akikareposteria.com/blog/que-es-la-alulosa</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://akikareposteria.com/blog/por-que-llena-mas-un-postre-keto</loc>
+    <priority>0.8</priority>
+  </url>
   <!-- Política de Tratamiento de Datos -->
   <url>
     <loc>https://akikareposteria.com/politica-tratamiento-datos</loc>
