@@ -353,12 +353,14 @@ async function handleOrderSubmit(e) {
 
         if (response.ok) {
             // Evento de Conversión para Meta Pixel
-            if (typeof fbq !== 'undefined') {
+            if (typeof fbq === 'function') {
+                const totalItems = cart.reduce((acc, item) => acc + item.qty, 0);
                 fbq('track', 'Purchase', {
                     value: totalPrice,
                     currency: 'COP',
                     content_name: 'Pedido Akika',
-                    num_items: cart.length
+                    content_type: 'product',
+                    num_items: totalItems
                 });
             }
 
